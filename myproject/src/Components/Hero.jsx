@@ -53,33 +53,12 @@ const Hero = () => {
 >
   VIEW INTERNATIONAL JOBS
 </button>
-          <button className="bg-gray-700 hover:bg-gray-800 px-6 py-3 rounded-md font-semibold transition">
+          <button className="bg-gray-700 hover:bg-gray-800 px-6 py-3 rounded-md font-semibold transition" onClick={() => navigate("/magicglobal")}>
             GLOBAL EMPLOYERS
           </button>
         </div>
       </div>
 
-    
-      {/* <div className="relative z-10 mt-16 w-full max-w-4xl px-6">
-        <div className="flex justify-between text-center">
-
-          <div>
-            <h3 className="text-3xl font-bold">2,500+</h3>
-            <p className="text-lg mt-1 font-serif">Candidates Placed</p>
-          </div>
-
-          <div>
-            <h3 className="text-3xl font-bold">200+</h3>
-            <p className="text-lg mt-1 font-serif">Global Employers</p>
-          </div>
-
-          <div>
-            <h3 className="text-3xl font-bold">100%</h3>
-            <p className="text-lg mt-1 font-serif">Visa Success Rate</p>
-          </div>
-
-        </div>
-      </div> */}
 
       
 
