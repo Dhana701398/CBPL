@@ -1,8 +1,10 @@
 import { memo, useState, useEffect } from "react";
+import { FaPhoneAlt, FaWhatsapp, FaBriefcase } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
 
 const Hero = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
-
+  const navigate = useNavigate();
   const images = [
     "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1600",
     "https://images.pexels.com/photos/6129688/pexels-photo-6129688.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -21,7 +23,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <div className="relative h-[660px] w-full overflow-hidden flex flex-col justify-center items-center text-white text-center px-6">
+    <div className="relative h-[660px] w-full overflow-hidden flex flex-col justify-center items-center text-white text-center px-6 " id="home">
 
      
       <img
@@ -45,10 +47,12 @@ const Hero = () => {
         </h1>
 
         <div className="mt-8 flex justify-center gap-4 flex-wrap">
-          <button className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-md font-semibold transition">
-            VIEW INTERNATIONAL JOBS
-          </button>
-
+        <button
+  onClick={() => navigate("/jobs")}
+  className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-md font-semibold transition"
+>
+  VIEW INTERNATIONAL JOBS
+</button>
           <button className="bg-gray-700 hover:bg-gray-800 px-6 py-3 rounded-md font-semibold transition">
             GLOBAL EMPLOYERS
           </button>
@@ -56,7 +60,7 @@ const Hero = () => {
       </div>
 
     
-      <div className="relative z-10 mt-16 w-full max-w-4xl px-6">
+      {/* <div className="relative z-10 mt-16 w-full max-w-4xl px-6">
         <div className="flex justify-between text-center">
 
           <div>
@@ -75,7 +79,10 @@ const Hero = () => {
           </div>
 
         </div>
-      </div>
+      </div> */}
+
+      
+
 
     </div>
   );

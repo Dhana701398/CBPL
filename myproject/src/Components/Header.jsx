@@ -1,105 +1,148 @@
-import { memo } from "react";
+import { memo, useState } from "react";
 import d1 from "../assets/d1.png";
+import { Link } from "react-router-dom";
 
 const Header = () => {
+
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [jobsOpen, setJobsOpen] = useState(false);
+  const [trainingOpen, setTrainingOpen] = useState(false);
+
   return (
     <div>
 
-      <div className="flex justify-between items-center px-10  ">
+     {/* HEADER */}
+     <div className="flex justify-between items-center px-4 sm:px-6 md:px-10 py-2">
 
-      
-        <img src={d1} alt="logo" className="w-28 object-contain  h-28 text-5xl" />
-      
-       
-        <div className="flex items-center gap-4 font-medium">
+        <img src={d1} alt="logo" className="w-16 sm:w-20 md:w-28 h-16 sm:h-20 md:h-28 object-contain" />
 
-          <a href="#" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md transition">
-            Home
-          </a>
+        {/* DESKTOP MENU */}
+        <div className="hidden lg:flex items-center gap-4 font-medium">
 
-          
-          <div className="relative group px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md transition">
-            <a href="#" className="flex items-center gap-1">
-              Jobs
-              <span className="text-sm">▾</span>
-            </a>
+          {/* 👉 YOUR ORIGINAL CODE SAME */}
+          <Link to="/" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md">Home</Link>
 
-            <div className="absolute left-0 top-full w-44 z-50
-                            bg-white text-black
-                            rounded-md shadow-lg border
-                            hidden group-hover:block">
+          <div className="relative group px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md">
+            <span className="flex items-center gap-1 cursor-pointer">Jobs ▾</span>
 
-              <a href="#" className="block px-4 py-2 text-sm hover:bg-gray-100">
-                International Jobs
-              </a>
-
-              <a href="#" className="block px-4 py-2 text-sm hover:bg-gray-100">
-               Career
-              </a>
+            <div className="absolute left-0 top-full w-44 bg-white text-black rounded-md shadow-lg border hidden group-hover:block z-10">
+              <Link to="/international" className="block px-4 py-2 text-sm hover:bg-gray-100">International Jobs</Link>
+              <Link to="/career" className="block px-4 py-2 text-sm hover:bg-gray-100">Career</Link>
             </div>
           </div>
 
-          <a href="#" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md transition">
-            Global Employers
-          </a>
+          <Link to="/magicglobal" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md">Global Employers</Link>
+          <Link to="/gov" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md">Govt/Non-Govt Partners</Link>
 
-          <a href="#" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md transition">
-            Govt/Non-Govt Partners
-          </a>
-
-         
           <div className="relative group">
-            <a href="#" className="flex items-center gap-1 px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md transition">
-              Training Centers
-              <span className="text-sm">▾</span>
-            </a>
+            <span className="flex items-center gap-1 px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md cursor-pointer">
+              Training Centers ▾
+            </span>
 
-            <div className="absolute left-0 top-full w-56 z-50
-                            bg-white text-black
-                            rounded-md shadow-lg border
-                            hidden group-hover:block">
-
-              <a href="#" className="block px-4 py-2 text-sm hover:bg-gray-100">Noida Training Center</a>
-              <a href="#" className="block px-4 py-2 text-sm hover:bg-gray-100">Pune Training Center</a>
-              <a href="#" className="block px-4 py-2 text-sm hover:bg-gray-100">Chandigarh Training Center</a>
-              <a href="#" className="block px-4 py-2 text-sm hover:bg-gray-100">Bangalore Training Center</a>
-              <a href="#" className="block px-4 py-2 text-sm hover:bg-gray-100">Kurukshetra Training Center</a>
-
+            <div className="absolute left-0 top-full w-56 z-50 bg-white text-black rounded-md shadow-lg border hidden group-hover:block">
+              <Link to="/noida" className="block px-4 py-2 text-sm hover:bg-gray-100">Noida Training Center</Link>
+              <Link to="/pune" className="block px-4 py-2 text-sm hover:bg-gray-100">Pune Training Center</Link>
+              <Link to="/chandigarh" className="block px-4 py-2 text-sm hover:bg-gray-100">Chandigarh Training Center</Link>
+              <Link to="/bangalore" className="block px-4 py-2 text-sm hover:bg-gray-100">Bangalore Training Center</Link>
+              <Link to="/kurukshetra" className="block px-4 py-2 text-sm hover:bg-gray-100">Kurukshetra Training Center</Link>
             </div>
           </div>
 
-          <a href="#" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md transition">
-            Blog
-          </a>
+          <Link to="/blog" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md">Blog</Link>
+          <Link to="/about" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md">About Us</Link>
 
-          <a href="#" className="px-3 py-2 hover:bg-blue-600 hover:text-white rounded-md transition">
-            About Us
-          </a>
-
-        
           <span className="text-sm">Technology Partner</span>
 
-         
-          <div className="relative flex items-center">
-            <div className="relative bg-blue-500 text-white px-6 py-1.5 text-sm font-semibold rounded-full shadow-md">
+          <div className="relative flex items-center"> 
+            <div className="bg-blue-500 text-white px-4 py-1 text-sm font-semibold rounded-full shadow-md">
               Salesforce
-
-          
-              <div className="absolute -top-2 left-3 w-5 h-5 bg-blue-500 rounded-full"></div>
-              <div className="absolute -top-3 right-4 w-4 h-4 bg-blue-500 rounded-full"></div>
             </div>
           </div>
 
         </div>
+
+        {/* MOBILE BUTTON */}
+        <button
+          onClick={() => setMenuOpen(!menuOpen)}
+          className="lg:hidden text-2xl p-2"
+        >
+          ☰
+        </button>
+
       </div>
 
-    
-      <div className="bg-gray-100 mt-2 py-2 px-4">
+      {/* MOBILE MENU (FULL WIDTH CLEAN UI) */}
+      <div
+        className={`lg:hidden bg-white shadow-md overflow-hidden transition-all duration-300 ${
+          menuOpen ? "max-h-[500px] py-4" : "max-h-0"
+        }`}
+      >
+
+        <div className="flex flex-col px-6 space-y-4 text-sm font-medium">
+
+          <Link to="/">Home</Link>
+
+          {/* Jobs */}
+          <div>
+            <div
+              onClick={() => setJobsOpen(!jobsOpen)}
+              className="flex justify-between items-center cursor-pointer"
+            >
+              Jobs <span>{jobsOpen ? "▲" : "▼"}</span>
+            </div>
+
+            <div
+              className={`overflow-hidden transition-all duration-300 ${
+                jobsOpen ? "max-h-40 mt-2" : "max-h-0"
+              }`}
+            >
+              <div className="pl-4 space-y-2">
+                <Link to="/international">International Jobs</Link>  <br />
+                <Link to="/career">Career</Link>
+              </div>
+            </div>
+          </div>
+
+          <Link to="/magicglobal">Global Employers</Link> 
+          <Link to="/gov">Govt/Non-Govt Partners</Link>
+
+          {/* Training */}
+          <div>
+            <div
+              onClick={() => setTrainingOpen(!trainingOpen)}
+              className="flex justify-between items-center cursor-pointer"
+            >
+              Training Centers <span>{trainingOpen ? "▲" : "▼"}</span>
+            </div>
+
+            <div
+              className={`overflow-hidden transition-all duration-300 ${
+                trainingOpen ? "max-h-60 mt-2" : "max-h-0"
+              }`}
+            >
+              <div className="pl-4 space-y-2">
+                <Link to="/noida">Noida</Link> <br />
+                <Link to="/pune">Pune</Link> <br />
+                <Link to="/chandigarh">Chandigarh</Link> <br />
+                <Link to="/bangalore">Bangalore</Link> <br />
+                <Link to="/kurukshetra">Kurukshetra</Link>
+              </div>
+            </div>
+          </div>
+
+          <Link to="/blog">Blog</Link>
+          <Link to="/about">About Us</Link>
+
+        </div>
+      </div>
+
+      {/* MARQUEE */}
+      <div className="bg-gray-100 mt-2 py-2 px-3 sm:px-4 shadow mb-2">
         <marquee
           behavior="scroll"
           direction="left"
-          scrollamount="5"
-          className="text-[15px] font-light font-serif text-gray-800"
+          scrollamount="10"
+          className="text-xs sm:text-sm md:text-[15px] font-light font-serif text-gray-800"
         >
           ⚠️ By way of the present Notice, it is brought to the knowledge of the public at large that Care4LaborIndia's agreement with all its partners for sourcing was valid until 31st January 2025.
 
