@@ -284,28 +284,27 @@ grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 px-4 sm:px-6 pb-10 sm:pb-16 shad
 
       </div>
 
-     <div
+   <div
   className="bg-cover bg-center mb-10 py-10 sm:py-12 px-4 sm:px-6"
   style={{
     backgroundImage:
       "url('https://magicbillion.in/wp-content/uploads/2024/03/testi-bg-1-1024x626.jpg')",
   }}
 >
-
   <h2 className="text-xl sm:text-3xl md:text-4xl font-serif font-semibold text-center leading-snug">
     What <span className="text-blue-600"> Global Employers</span> <br />
     Say About Us
   </h2>
 
-  {/* MAIN FIX */}
-  <div className="flex flex-col md:flex-row items-center justify-center 
-  gap-6 sm:gap-8 md:gap-10 py-8 max-w-7xl mx-auto">
+  {/* ✅ FIX HERE */}
+  <div className="flex flex-wrap justify-center items-stretch gap-6 sm:gap-8 md:gap-10 py-8 max-w-7xl mx-auto">
 
     {/* Card 1 */}
-    <div className="bg-blue-100 p-5 sm:p-6 md:p-8 rounded-lg w-full sm:w-[450px] md:w-[520px]">
-
-      <div className="bg-white p-4 sm:p-5 rounded-lg">
-        <p className="text-sm sm:text-base md:text-lg font-serif">
+    <div className="bg-blue-100 p-5 sm:p-6 md:p-8 rounded-lg 
+    w-full sm:w-[45%] lg:w-[30%] flex flex-col">
+      
+      <div className="bg-white p-4 sm:p-5 rounded-lg flex-1">
+        <p className="text-sm sm:text-base md:text-lg font-serif leading-relaxed">
           "Care4LaborIndia have consistently provided us with highly skilled and
           dedicated candidates from India, helping us build a strong diverse team.
           Their professionalism and dedication make them a trusted partner in
@@ -326,14 +325,14 @@ grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 px-4 sm:px-6 pb-10 sm:pb-16 shad
           </span>
         </p>
       </div>
-
     </div>
 
     {/* Card 2 */}
-    <div className="bg-blue-100 p-5 sm:p-6 md:p-8 rounded-lg w-full sm:w-[450px] md:w-[520px]">
-
-      <div className="bg-white p-4 sm:p-6 rounded-lg">
-        <p className="text-sm sm:text-base md:text-lg font-serif">
+    <div className="bg-blue-100 p-5 sm:p-6 md:p-8 rounded-lg 
+    w-full sm:w-[45%] lg:w-[30%] flex flex-col">
+      
+      <div className="bg-white p-4 sm:p-6 rounded-lg flex-1">
+        <p className="text-sm sm:text-base md:text-lg font-serif leading-relaxed">
           "Care4LaborIndia flexible approach while sourcing candidates has been
           top-notch, and their ongoing support throughout the process makes them a
           trusted ally in our hiring efforts."
@@ -353,14 +352,14 @@ grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 px-4 sm:px-6 pb-10 sm:pb-16 shad
           </span>
         </p>
       </div>
-
     </div>
 
     {/* Card 3 */}
-    <div className="bg-blue-100 p-5 sm:p-6 md:p-8 rounded-lg w-full sm:w-[450px] md:w-[520px]">
-
-      <div className="bg-white p-4 sm:p-5 rounded-lg">
-        <p className="text-sm sm:text-base md:text-lg font-serif">
+    <div className="bg-blue-100 p-5 sm:p-6 md:p-8 rounded-lg 
+    w-full sm:w-[45%] lg:w-[30%] flex flex-col">
+      
+      <div className="bg-white p-4 sm:p-5 rounded-lg flex-1">
+        <p className="text-sm sm:text-base md:text-lg font-serif leading-relaxed">
           " I would like to thank the Care4LaborIndia Team for  
           their tremendous effort in understanding our 
           unique requirements and providing us with the  
@@ -383,18 +382,15 @@ grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 px-4 sm:px-6 pb-10 sm:pb-16 shad
           </span>
         </p>
       </div>
-
     </div>
 
   </div>
 
-  {/* BUTTON FIX */}
   <div className="flex justify-center">
-    <button className="text-sm sm:text-base bg-blue-700 text-white px-4 sm:px-5 py-2 sm:py-3 rounded-sm">
+    <button className="text-sm sm:text-base bg-blue-700 text-white px-4 sm:px-5 py-2 sm:py-3 rounded-sm hover:bg-blue-800 transition">
       LEARN MORE
     </button>
   </div>
-
 </div>
 
     </div>

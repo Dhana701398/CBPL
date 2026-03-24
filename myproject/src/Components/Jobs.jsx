@@ -262,7 +262,7 @@ alt="training center"
 </section>
 
   {/* //section 04 */}
-<div className="mt-10 sm:mt-14 md:mt-16 px-4 sm:px-6">
+<div className="mt-10 sm:mt-14 md:mt-16 px-4 sm:px-6 pb-12">
 
   <h2 className="text-center text-xl sm:text-3xl md:text-4xl font-serif pb-10 sm:pb-14 md:pb-16 leading-snug">
     Taking Indian talent across the globe

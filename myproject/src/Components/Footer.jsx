@@ -1,7 +1,12 @@
 import { memo } from 'react';
-import { FaGlobe, FaFacebook, FaInstagram, FaYoutube, FaPhoneAlt } from "react-icons/fa";
+import { FaGlobe, FaFacebook, FaInstagram, FaYoutube, FaPhoneAlt,FaChevronUp } from "react-icons/fa";
 
 const Footer = () => {
+  
+const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <div>
       <footer className="bg-gray-900 text-gray-300 pt-10 sm:pt-12 md:pt-16 pb-6 sm:pb-8">
@@ -120,7 +125,13 @@ const Footer = () => {
           </div>
 
         </div>
-
+{/* Back to Top Button */}
+     <button
+  onClick={scrollToTop}
+  className="fixed bottom-8 left-8 bg-blue-500 hover:bg-blue-600 text-white p-4 rounded-full shadow-lg transition-transform transform hover:scale-110 z-50"
+>
+  <FaChevronUp size={24} />
+</button>
       </footer>
     </div>
   );

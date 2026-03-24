@@ -567,105 +567,75 @@ Manoj supports business growth by aligning sales initiatives with delivery opera
 
 
 {/* section 08 */}
-<section className="py-12 sm:py-16 md:py-24 px-4 sm:px-6 bg-gray-100">
+<section className="py-10 px-4 bg-gray-100">
 
-<div className="max-w-7xl mx-auto">
+  <div className="max-w-7xl mx-auto">
 
-<h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-10 sm:mb-14 md:mb-20">
-Our <span className="text-teal-600">Journey</span>
-</h2>
+    <h2 className="text-xl font-bold text-center mb-8">
+      Our <span className="text-teal-600">Journey</span>
+    </h2>
 
-{/* Timeline */}
-<div className="relative overflow-x-auto scroll-smooth">
+    {/* Timeline Scroll */}
+    <div className="flex overflow-x-auto gap-5 snap-x snap-mandatory scroll-smooth pb-4">
 
-{/* Line */}
-<div className="absolute top-5 left-0 w-full h-[2px] bg-gray-300 hidden md:block"></div>
+      {[
+        {
+          year: "2018",
+          title: "Laying the Foundation",
+          desc: "Care4LaborIndia started with a clear mission that laid the foundation for the company’s journey."
+        },
+        {
+          year: "2019",
+          title: "First Big Step",
+          desc: "Our first batch of CNC fitters successfully reached Romania."
+        },
+        {
+          year: "2021",
+          title: "New Directions",
+          desc: "We launched the new “Upskilling & Jobs” vertical and expanded into Germany."
+        },
+        {
+          year: "2022",
+          title: "Rapid Growth",
+          desc: "With 10x growth since 2021, we connected employers with skilled candidates."
+        },
+        {
+          year: "2023",
+          title: "Global Impact",
+          desc: "Operating in 15 countries, facilitating migration of 3000 Indians annually."
+        },
+        {
+          year: "2024",
+          title: "Broadening Reach",
+          desc: "Expanded to Greece and Italy while launching language training centers."
+        }
+      ].map((item, i) => (
+        <div
+          key={i}
+          className="min-w-[220px] bg-white rounded-xl shadow-md p-4 snap-start flex-shrink-0"
+        >
 
-<div className="flex justify-between text-center relative min-w-[900px] md:min-w-0 gap-6 md:gap-0 snap-x snap-mandatory">
+          {/* Year */}
+          <div className="w-10 h-10 bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-semibold mx-auto">
+            {item.year}
+          </div>
 
-{/* Item */}
-<div className="w-[160px] sm:w-[180px] flex-shrink-0 snap-start">
-<div className="w-10 h-10 mx-auto bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-semibold">
-2018
-</div>
-<h3 className="mt-4 sm:mt-6 font-semibold text-base sm:text-lg">
-Laying the Foundation
-</h3>
-<p className="text-xs sm:text-sm text-gray-600 mt-2">
-Care4LaborIndia started with a clear mission that laid the foundation for the company’s journey.
-</p>
-</div>
+          {/* Title */}
+          <h3 className="mt-4 font-semibold text-sm text-center">
+            {item.title}
+          </h3>
 
-{/* Item */}
-<div className="w-[160px] sm:w-[180px] flex-shrink-0 snap-start">
-<div className="w-10 h-10 mx-auto bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-semibold">
-2019
-</div>
-<h3 className="mt-4 sm:mt-6 font-semibold text-base sm:text-lg">
-First Big Step
-</h3>
-<p className="text-xs sm:text-sm text-gray-600 mt-2">
-Our first batch of CNC fitters successfully reached Romania.
-</p>
-</div>
+          {/* Description */}
+          <p className="text-xs text-gray-600 mt-2 text-center leading-relaxed">
+            {item.desc}
+          </p>
 
-{/* Item */}
-<div className="w-[160px] sm:w-[180px] flex-shrink-0 snap-start">
-<div className="w-10 h-10 mx-auto bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-semibold">
-2021
-</div>
-<h3 className="mt-4 sm:mt-6 font-semibold text-base sm:text-lg">
-New Directions
-</h3>
-<p className="text-xs sm:text-sm text-gray-600 mt-2">
-We launched the new “Upskilling & Jobs” vertical and expanded into Germany.
-</p>
-</div>
+        </div>
+      ))}
 
-{/* Item */}
-<div className="w-[160px] sm:w-[180px] flex-shrink-0 snap-start">
-<div className="w-10 h-10 mx-auto bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-semibold">
-2022
-</div>
-<h3 className="mt-4 sm:mt-6 font-semibold text-base sm:text-lg">
-Rapid Growth
-</h3>
-<p className="text-xs sm:text-sm text-gray-600 mt-2">
-With 10x growth since 2021, we connected employers with skilled candidates.
-</p>
-</div>
+    </div>
 
-{/* Item */}
-<div className="w-[160px] sm:w-[180px] flex-shrink-0 snap-start">
-<div className="w-10 h-10 mx-auto bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-semibold">
-2023
-</div>
-<h3 className="mt-4 sm:mt-6 font-semibold text-base sm:text-lg">
-Global Impact
-</h3>
-<p className="text-xs sm:text-sm text-gray-600 mt-2">
-Operating in 15 countries, facilitating migration of 3000 Indians annually.
-</p>
-</div>
-
-{/* Item */}
-<div className="w-[160px] sm:w-[180px] flex-shrink-0 snap-start">
-<div className="w-10 h-10 mx-auto bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-semibold">
-2024
-</div>
-<h3 className="mt-4 sm:mt-6 font-semibold text-base sm:text-lg">
-Broadening Reach
-</h3>
-<p className="text-xs sm:text-sm text-gray-600 mt-2">
-Expanded to Greece and Italy while launching language training centers.
-</p>
-</div>
-
-</div>
-
-</div>
-
-</div>
+  </div>
 
 </section>
 
